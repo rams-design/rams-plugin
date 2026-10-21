@@ -1,6 +1,6 @@
 {
   "name": "rams",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Design review for UI code: quick checks while you edit, scored reviews with patches, and accessibility checks (WCAG 2.2), from rams.ai.",
   "author": {
     "name": "Rams",
