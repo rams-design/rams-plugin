@@ -42,13 +42,16 @@ Ask for a review naturally ("review this component for design issues") or run
 labels, keyboard access, focus, contrast, touch targets) and visual design
 (spacing, typography, color, component states), each finding with a fix.
 
+Run `/roast` (or say "roast my design") for the same check delivered as a short
+roast from a stern old designer: a line for each of the worst real findings,
+then the fixes. It needs the Rams MCP below.
+
 ## The full engine
 
 Without the hosted engine, this plugin runs locally as a heuristic review. The
 hosted engine at [rams.ai](https://www.rams.ai/?utm_source=skill&utm_medium=github-readme)
-reviews with the full scored rule set (live list at
-[rams.ai/rules](https://www.rams.ai/rules)), verified re-reviews, and one-click
-fix suggestions.
+reviews with the full scored rule set, verified re-reviews, and one-click fix
+suggestions.
 
 ### Rams MCP (the hosted engine as a tool)
 
